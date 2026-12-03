@@ -1,0 +1,996 @@
+// 主题适配样式文件
+@use './variables.scss' as *;
+
+// Element Plus 组件深色模式适配
+.el-card {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+  
+  .el-card__header {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color-split) !important;
+    color: var(--text-color) !important;
+  }
+}
+
+// 表格样式适配
+.el-table {
+  background-color: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  
+  th, td {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-color: var(--border-color-split) !important;
+  }
+  
+  .el-table__header {
+    background-color: var(--background-color-light) !important;
+  }
+  
+  .el-table__row:hover td {
+    background-color: var(--accent-color) !important;
+  }
+}
+
+// 菜单样式适配
+.el-menu {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  
+  .el-menu-item, .el-submenu__title {
+    color: var(--text-color-secondary) !important;
+    
+    &:hover {
+      background-color: var(--accent-color) !important;
+      color: var(--text-color) !important;
+    }
+    
+    &.is-active {
+      color: $primary-color !important;
+      background-color: var(--accent-color) !important;
+    }
+  }
+  
+  .el-submenu .el-menu {
+    background-color: var(--background-color-light) !important;
+  }
+}
+
+// 对话框样式适配
+.el-dialog {
+  background: var(--card-bg) !important;
+  
+  .el-dialog__header {
+    background: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-bottom: 1px solid var(--border-color-split) !important;
+  }
+  
+  .el-dialog__body {
+    background: var(--card-bg) !important;
+    color: var(--text-color) !important;
+  }
+  
+  .el-dialog__headerbtn .el-dialog__close {
+    color: var(--text-color-secondary) !important;
+    
+    &:hover {
+      color: var(--text-color) !important;
+    }
+  }
+}
+
+// 下拉菜单样式适配
+.el-dropdown-menu {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  
+  .el-dropdown-menu__item {
+    color: var(--text-color) !important;
+    
+    &:hover {
+      background-color: var(--accent-color) !important;
+      color: var(--text-color) !important;
+    }
+  }
+}
+
+// 抽屉样式适配
+.el-drawer {
+  background: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  
+  .el-drawer__header {
+    color: var(--text-color) !important;
+    border-bottom: 1px solid var(--border-color-split) !important;
+  }
+}
+
+// 分页器样式适配
+.el-pagination {
+  .el-pagination__total,
+  .el-pagination__jump,
+  .el-pager li {
+    color: var(--text-color) !important;
+  }
+  
+  .el-pager li:not(.disabled):hover {
+    color: $primary-color !important;
+  }
+  
+  .el-pager li.active {
+    color: $primary-color !important;
+  }
+}
+
+// 表单样式适配
+.el-form-item__label {
+  color: var(--text-color) !important;
+}
+
+.el-input {
+  .el-input__inner {
+    background-color: var(--surface-bg) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-color) !important;
+    
+    &:focus {
+      border-color: $primary-color !important;
+    }
+  }
+}
+
+.el-textarea {
+  .el-textarea__inner {
+    background-color: var(--surface-bg) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-color) !important;
+    
+    &:focus {
+      border-color: $primary-color !important;
+    }
+  }
+}
+
+.el-select {
+  .el-input .el-input__inner {
+    background-color: var(--surface-bg) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-color) !important;
+  }
+}
+
+.el-select-dropdown {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  
+  .el-select-dropdown__item {
+    color: var(--text-color) !important;
+    
+    &:hover {
+      background-color: var(--accent-color) !important;
+    }
+    
+    &.selected {
+      color: $primary-color !important;
+      background-color: var(--accent-color) !important;
+    }
+  }
+}
+
+// 日期选择器样式适配
+.el-picker-panel {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+  
+  .el-picker-panel__header {
+    color: var(--text-color) !important;
+  }
+  
+  .el-date-table td {
+    color: var(--text-color-secondary) !important;
+    
+    &:hover {
+      background-color: var(--accent-color) !important;
+    }
+  }
+  
+  .el-date-table td.today {
+    color: $primary-color !important;
+  }
+  
+  .el-date-table td.current {
+    background-color: $primary-color !important;
+    color: #fff !important;
+  }
+}
+
+// 消息提示样式适配
+.el-message {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+
+.el-notification {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+  
+  .el-notification__title {
+    color: var(--text-color) !important;
+  }
+  
+  .el-notification__content {
+    color: var(--text-color-secondary) !important;
+  }
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-color-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color-base);
+  border-radius: 4px;
+  transition: background 0.3s ease;
+  
+  &:hover {
+    background: var(--text-color-disabled);
+  }
+}
+
+// 通用卡片样式
+.theme-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px var(--shadow-color);
+  transition: all 0.3s ease;
+  
+  &:hover {
+    box-shadow: 0 4px 16px var(--shadow-color);
+  }
+}
+
+// 通用遮罩样式
+.theme-overlay {
+  background: var(--overlay-bg);
+}
+
+// 通用分割线样式
+.theme-divider {
+  border-color: var(--border-color-split);
+}
+
+// TopBar 组件适配
+.top-bar {
+  background: var(--card-bg) !important;
+  box-shadow: 0 2px 8px var(--shadow-color) !important;
+  border-bottom: 1px solid var(--border-color-split) !important;
+  
+  .title {
+    color: $primary-color !important;
+  }
+  
+  .nav-menu {
+    background: transparent !important;
+    
+    .el-menu-item {
+      color: var(--text-color-secondary) !important;
+      
+      &:hover {
+        background-color: var(--accent-color) !important;
+        color: var(--text-color) !important;
+      }
+      
+      &.is-active {
+        color: #007750 !important;
+        background-color: var(--accent-color) !important;
+        border-bottom-color: #007750 !important;
+      }
+    }
+    
+    // Element Plus Menu 高亮样式覆盖
+    &.el-menu--horizontal .el-menu-item.is-active {
+      border-bottom-color: #007750 !important;
+      color: #007750 !important;
+    }
+  }
+}
+
+// FuncCard 组件适配
+.func-card {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+  
+  &:hover {
+    background: var(--accent-color) !important;
+    box-shadow: 0 2px 12px var(--shadow-color) !important;
+  }
+  
+  .func-title {
+    color: $primary-color !important;
+  }
+  
+  .func-desc {
+    color: var(--text-color-secondary) !important;
+  }
+}
+
+// NavCard 组件适配
+.nav-card {
+  background: var(--accent-color) !important;
+  border-color: $primary-color !important;
+  
+  &:hover {
+    background: var(--accent-color) !important;
+    box-shadow: 0 4px 12px var(--shadow-color) !important;
+  }
+  
+  .nav-title {
+    color: var(--text-color) !important;
+  }
+  
+  .nav-subtitle {
+    color: var(--text-color-secondary) !important;
+  }
+}
+
+// CategoryCard 组件适配
+.category-card {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  box-shadow: 0 2px 8px var(--shadow-color) !important;
+  
+  .category-title {
+    color: $primary-color !important;
+  }
+  
+  .category-desc {
+    color: var(--text-color-secondary) !important;
+  }
+  
+  .category-more {
+    color: $primary-color !important;
+  }
+}
+
+// TabBar 组件适配
+.tab-bar {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color-split) !important;
+  
+  .tab-item {
+    color: var(--text-color-secondary) !important;
+    
+    &.active {
+      color: $primary-color !important;
+      background: var(--accent-color) !important;
+    }
+    
+    &:hover {
+      background: var(--accent-color) !important;
+    }
+  }
+}
+
+// ActivityList 组件适配
+.activity-item {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  
+  .activity-title {
+    color: var(--text-color) !important;
+  }
+  
+  .activity-desc {
+    color: var(--text-color-secondary) !important;
+  }
+  
+  .activity-meta {
+    color: var(--text-color-disabled) !important;
+  }
+}
+
+// Home页面样式适配
+.home-mobile {
+  background: var(--background-color) !important;
+  color: var(--text-color) !important;
+  
+  .top-bar-m {
+    background: var(--card-bg) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    border-bottom: 1px solid var(--border-color-split) !important;
+    
+    .nickname {
+      color: var(--text-color) !important;
+    }
+    
+    .vip {
+      background: $primary-color !important;
+      color: #fff !important;
+    }
+    
+    .icon-btn {
+      background: var(--surface-bg) !important;
+      border-color: var(--border-color) !important;
+      color: var(--text-color-secondary) !important;
+      
+      &:hover {
+        background: var(--accent-color) !important;
+        border-color: $primary-color !important;
+      }
+    }
+  }
+  
+  .search-bar-m {
+    background: var(--card-bg) !important;
+    
+    .el-input {
+      .el-input__wrapper {
+        background: var(--surface-bg) !important;
+        border-color: var(--border-color) !important;
+        box-shadow: 0 0 0 1px var(--border-color) inset !important;
+        
+        .el-input__inner {
+          background: transparent !important;
+          color: var(--text-color) !important;
+          
+          &::placeholder {
+            color: var(--text-color-disabled) !important;
+          }
+        }
+        
+        &:hover {
+          border-color: $primary-color !important;
+          box-shadow: 0 0 0 1px $primary-color inset !important;
+        }
+        
+        &.is-focus {
+          border-color: $primary-color !important;
+          box-shadow: 0 0 0 1px $primary-color inset !important;
+        }
+      }
+    }
+  }
+  
+  .tab-bar-m {
+    background: var(--card-bg) !important;
+    border-bottom-color: var(--border-color-split) !important;
+    
+    .tab-item {
+      color: var(--text-color-secondary) !important;
+      
+      &.active {
+        color: $primary-color !important;
+        background: var(--accent-color) !important;
+        border-bottom-color: $primary-color !important;
+      }
+      
+      &:hover:not(.active) {
+        color: var(--text-color) !important;
+        background: var(--background-color-light) !important;
+      }
+    }
+  }
+  
+  .icon-group-m {
+    background: var(--card-bg) !important;
+  }
+  
+  .nav-section {
+    background: var(--card-bg) !important;
+    
+    .nav-title {
+      color: $primary-color !important;
+    }
+  }
+  
+  .life-section {
+    background: var(--card-bg) !important;
+    
+    .life-title {
+      color: $primary-color !important;
+    }
+    
+    .life-item {
+      background: var(--background-color-light) !important;
+      border: 1px solid var(--border-color) !important;
+      
+      .life-item-title {
+        color: $primary-color !important;
+      }
+      
+      .life-item-desc {
+        color: var(--text-color-secondary) !important;
+      }
+      
+      .life-detail-btn {
+        color: $primary-color !important;
+        
+        &:hover {
+          background: var(--accent-color) !important;
+        }
+      }
+    }
+  }
+}
+
+// 通用表单样式适配
+.el-form {
+  .el-form-item__label {
+    color: var(--text-color) !important;
+  }
+}
+
+// 通用按钮样式适配
+.el-button {
+  &--text {
+    color: $primary-color !important;
+    
+    &:hover {
+      background: var(--accent-color) !important;
+    }
+  }
+}
+
+// 头像组件适配
+.el-avatar {
+  background: var(--surface-bg) !important;
+  color: var(--text-color) !important;
+  border: 2px solid var(--border-color) !important;
+}
+
+// Parttime页面适配
+.parttime-page {
+  background: var(--background-color) !important;
+  
+  .page-header {
+    background: var(--card-bg) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    .page-title {
+      color: var(--text-color) !important;
+    }
+    
+    .back-btn {
+      color: var(--text-color-secondary) !important;
+      
+      &:hover {
+        background: var(--accent-color) !important;
+      }
+    }
+    
+    .search-input {
+      .el-input__wrapper {
+        background: var(--surface-bg) !important;
+        border-color: var(--border-color) !important;
+        box-shadow: 0 0 0 1px var(--border-color) inset !important;
+        
+        .el-input__inner {
+          background: transparent !important;
+          color: var(--text-color) !important;
+          
+          &::placeholder {
+            color: var(--text-color-disabled) !important;
+          }
+        }
+        
+        &:hover {
+          border-color: $primary-color !important;
+        }
+        
+        &.is-focus {
+          border-color: $primary-color !important;
+          box-shadow: 0 0 0 1px $primary-color inset !important;
+        }
+      }
+    }
+  }
+  
+  .filter-bar {
+    background: var(--card-bg) !important;
+    border-bottom-color: var(--border-color-split) !important;
+  }
+  
+  .job-card {
+    background: var(--card-bg) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    &:hover {
+      box-shadow: 0 4px 20px var(--shadow-color) !important;
+    }
+    
+    .job-title {
+      color: var(--text-color) !important;
+    }
+    
+    .job-salary {
+      color: #e6a23c !important;
+    }
+    
+    .company-name {
+      color: var(--text-color-secondary) !important;
+    }
+    
+    .job-description {
+      color: var(--text-color-secondary) !important;
+    }
+    
+    .detail-item {
+      color: var(--text-color-disabled) !important;
+    }
+    
+    .job-meta {
+      color: var(--text-color-disabled) !important;
+    }
+    
+    .job-logo img {
+      border-color: var(--border-color) !important;
+    }
+  }
+}
+
+// NotFound页面适配
+.not-found-page {
+  background: var(--background-color) !important;
+  
+  .error-number {
+    color: var(--text-color-disabled) !important;
+  }
+  
+  .error-title {
+    color: var(--text-color) !important;
+  }
+  
+  .error-description {
+    color: var(--text-color-secondary) !important;
+  }
+  
+  .suggestions {
+    background: var(--card-bg) !important;
+    box-shadow: 0 4px 20px var(--shadow-color) !important;
+    
+    h3 {
+      color: var(--text-color) !important;
+    }
+  }
+  
+  .suggestion-link {
+    border-color: var(--border-color) !important;
+    color: var(--text-color-secondary) !important;
+    
+    &:hover {
+      border-color: #007750 !important;
+      background: var(--accent-color) !important;
+      color: #007750 !important;
+    }
+  }
+}
+
+// 全局页面头部适配
+.page-header {
+  background: var(--card-bg) !important;
+  box-shadow: 0 2px 8px var(--shadow-color) !important;
+  
+  .page-title {
+    color: var(--text-color) !important;
+  }
+}
+
+// 全局搜索框适配
+.search-input,
+.el-input.search-input {
+  .el-input__wrapper {
+    background: var(--surface-bg) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: 0 0 0 1px var(--border-color) inset !important;
+    
+    .el-input__inner {
+      background: transparent !important;
+      color: var(--text-color) !important;
+      
+      &::placeholder {
+        color: var(--text-color-disabled) !important;
+      }
+    }
+    
+    &:hover {
+      border-color: $primary-color !important;
+      box-shadow: 0 0 0 1px $primary-color inset !important;
+    }
+    
+    &.is-focus {
+      border-color: $primary-color !important;
+      box-shadow: 0 0 0 1px $primary-color inset !important;
+    }
+  }
+  
+  .el-input-group__append {
+    background: var(--surface-bg) !important;
+    border-color: var(--border-color) !important;
+    
+    .el-button {
+      background: transparent !important;
+      border: none !important;
+      color: var(--text-color-secondary) !important;
+      
+      &:hover {
+        color: $primary-color !important;
+      }
+    }
+  }
+}
+
+// 全局卡片容器适配
+.card-container,
+.content-card,
+.main-card {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  box-shadow: 0 2px 8px var(--shadow-color) !important;
+}
+
+// 全局筛选栏适配
+.filter-bar,
+.filter-container {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color-split) !important;
+}
+
+// 全局空状态适配
+.empty-container,
+.loading-container {
+  background: var(--background-color) !important;
+  color: var(--text-color-secondary) !important;
+}
+
+// Express页面适配
+.express {
+  background: var(--background-color) !important;
+  padding: 20px !important;
+  
+  h2 {
+    color: var(--text-color) !important;
+  }
+  
+  .express-actions {
+    background: var(--card-bg) !important;
+    padding: 16px !important;
+    border-radius: 8px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+  }
+  
+  .express-list {
+    background: var(--background-color) !important;
+  }
+  
+  .express-item {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px !important;
+    padding: 16px !important;
+    margin-bottom: 12px !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    .express-info {
+      color: var(--text-color) !important;
+      
+      .express-type {
+        color: var(--text-color) !important;
+      }
+      
+      .express-code {
+        color: var(--text-color-secondary) !important;
+      }
+      
+      .express-status {
+        &.pending {
+          color: #e6a23c !important;
+        }
+        
+        &.received {
+          color: #67c23a !important;
+        }
+        
+        &.completed {
+          color: #909399 !important;
+        }
+      }
+    }
+    
+    .express-contact,
+    .express-note {
+      color: var(--text-color-secondary) !important;
+    }
+    
+    .express-receiver {
+      color: var(--text-color) !important;
+      background: var(--accent-color) !important;
+      padding: 8px !important;
+      border-radius: 4px !important;
+      margin: 8px 0 !important;
+    }
+  }
+}
+
+// Market页面适配
+.market,
+.market-page {
+  background: var(--background-color) !important;
+  
+  h2 {
+    color: var(--text-color) !important;
+  }
+  
+  .market-actions,
+  .filter-bar {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color-split) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+  }
+  
+  .market-item,
+  .product-card {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    &:hover {
+      box-shadow: 0 4px 16px var(--shadow-color) !important;
+    }
+    
+    .product-title {
+      color: var(--text-color) !important;
+    }
+    
+    .product-price {
+      color: #e6a23c !important;
+    }
+    
+    .product-desc {
+      color: var(--text-color-secondary) !important;
+    }
+    
+    .seller-info {
+      color: var(--text-color-disabled) !important;
+    }
+  }
+}
+
+// Forum页面适配
+.forum,
+.forum-page {
+  background: var(--background-color) !important;
+  
+  .forum-header {
+    background: var(--card-bg) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    h2 {
+      color: var(--text-color) !important;
+    }
+  }
+  
+  .forum-category {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    
+    .category-name {
+      color: var(--text-color) !important;
+    }
+    
+    .category-desc {
+      color: var(--text-color-secondary) !important;
+    }
+  }
+  
+  .topic-item,
+  .post-item {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    .topic-title,
+    .post-title {
+      color: var(--text-color) !important;
+    }
+    
+    .topic-content,
+    .post-content {
+      color: var(--text-color-secondary) !important;
+    }
+    
+    .topic-meta,
+    .post-meta {
+      color: var(--text-color-disabled) !important;
+    }
+  }
+}
+
+// LostFound页面适配
+.lost-found,
+.lost-found-page {
+  background: var(--background-color) !important;
+  
+  .lost-item,
+  .found-item {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    .item-title {
+      color: var(--text-color) !important;
+    }
+    
+    .item-desc {
+      color: var(--text-color-secondary) !important;
+    }
+    
+    .item-location,
+    .item-time {
+      color: var(--text-color-disabled) !important;
+    }
+  }
+}
+
+// Profile页面适配
+.profile,
+.profile-page {
+  background: var(--background-color) !important;
+  
+  .profile-header {
+    background: var(--card-bg) !important;
+    box-shadow: 0 2px 8px var(--shadow-color) !important;
+    
+    .profile-name {
+      color: var(--text-color) !important;
+    }
+    
+    .profile-bio {
+      color: var(--text-color-secondary) !important;
+    }
+  }
+  
+  .profile-stats {
+    background: var(--card-bg) !important;
+    border-color: var(--border-color) !important;
+    
+    .stat-item {
+      .stat-value {
+        color: var(--text-color) !important;
+      }
+      
+      .stat-label {
+        color: var(--text-color-secondary) !important;
+      }
+    }
+  }
+  
+  .profile-menu {
+    background: var(--card-bg) !important;
+    
+    .menu-item {
+      color: var(--text-color) !important;
+      border-bottom-color: var(--border-color-split) !important;
+      
+      &:hover {
+        background: var(--accent-color) !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+/* Edge 浏览器兼容性修复 */
+
+/* 修复Edge中flexbox的兼容性问题 */
+.login-container {
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  background: #ffffff;
+  padding: 20px;
+}
+
+/* 修复Edge中的视口单位问题 */
+@supports (-ms-ime-align: auto) {
+  .login-container {
+    min-height: 100vh;
+    min-height: calc(100vh - 0px); /* Edge fallback */
+  }
+}
+
+/* 修复Edge中的CSS Grid兼容性 */
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+  .login-box {
+    display: block; /* Edge fallback */
+  }
+}
+
+/* 修复Edge中Element Plus组件的样式问题 */
+.el-input__inner {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.el-button {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-transition: all 0.3s;
+  -moz-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+
+/* 修复Edge中的border-radius和box-shadow问题 */
+.login-box {
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  border-radius: 12px;
+  -webkit-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  -moz-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* 修复Edge中的CSS变量问题 */
+:root {
+  --el-color-primary: #007750;
+  --el-color-primary-light-3: #40a373;
+  --el-color-primary-light-5: #66b388;
+  --el-color-primary-light-7: #8cc29e;
+  --el-color-primary-light-8: #a6d1b3;
+  --el-color-primary-light-9: #bfe0c9;
+  --el-color-primary-dark-2: #005c3b;
+}
+
+/* Edge中不支持CSS变量时的回退样式 */
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+  .login-button {
+    background-color: #007750 !important;
+    border-color: #007750 !important;
+  }
+  
+  .login-button:hover {
+    background-color: #005c3b !important;
+    border-color: #005c3b !important;
+  }
+}

@@ -1,0 +1,86 @@
+# 测试环境配置
+spring:
+  profiles:
+    active: test
+    
+  # 数据源配置(测试环境使用MySQL)
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/hubucloud_test?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: ${DB_USERNAME:hubucloud_test}
+    password: ${DB_PASSWORD:change-me}
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+
+  # JPA配置
+  jpa:
+    hibernate:
+      ddl-auto: update  # 测试环境更新表结构
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: false
+
+  # Redis配置（测试环境使用Redis）
+  redis:
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
+    password: ${REDIS_PASSWORD:change-me}
+    database: 1  # 使用数据库1
+    timeout: 3000ms
+    lettuce:
+      pool:
+        max-active: 10
+        max-idle: 8
+        min-idle: 2
+
+  # Elasticsearch配置
+  elasticsearch:
+    uris: ${ES_URIS:http://localhost:9200}
+    username: ${ES_USERNAME:}
+    password: ${ES_PASSWORD:change-me}
+
+# H2控制台关闭
+  h2:
+    console:
+      enabled: false
+
+# 测试环境专用配置
+debug: false
+
+# 文件存储配置
+file:
+  upload:
+    path: /data/uploads/test
+    url-prefix: http://test.hubucloud.com/files
+
+# 邮件配置（测试环境启用）
+mail:
+  enabled: true
+  smtp:
+    host: ${MAIL_HOST:smtp.qq.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:test@hubu.edu.cn}
+    password: ${MAIL_PASSWORD:change-me}
+
+# 日志配置
+logging:
+  level:
+    com.hubu.cloud: info
+    org.springframework.web: warn
+    org.hibernate.SQL: false
+  file:
+    name: /var/log/hubucloud/hubucloud-test.log
+    max-size: 100MB
+    max-history: 30
+
+# JWT配置（测试环境使用不同密钥）
+jwt:
+  secret: ${JWT_SECRET:change-me-to-a-random-string-of-at-least-64-characters-000000000000}
+  expiration: 86400  # 测试环境1天过期
+EOF

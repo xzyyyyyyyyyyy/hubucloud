@@ -1,0 +1,118 @@
+# 主配置文件
+spring:
+  profiles:
+    active: dev  # 默认使用开发环境，生产环境通过-Dspring.profiles.active=prod覆盖
+  application:
+    name: hubucloud-backend
+  # Jackson配置
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      accept-empty-string-as-null-object: true
+  # 文件上传配置
+  servlet:
+    multipart:
+      max-file-size: 30MB
+      max-request-size: 60MB
+      enabled: true
+
+# 应用安全审计配置
+app:
+  security:
+    audit:
+      enabled: true                    # 是否启用用户行为审计日志
+      retention-days: 365              # 日志保留天数
+      log-request-details: true        # 是否记录请求详情
+      log-response-details: false      # 是否记录响应详情
+      log-sensitive-actions: true      # 是否记录敏感操作
+      enable-anomaly-detection: true   # 是否启用异常行为检测
+      risk-threshold: 80               # 风险评估阈值
+      enable-real-time-alert: false    # 是否启用实时告警
+      alert-email: admin@example.com   # 告警邮箱
+      batch-size: 100                  # 批量处理大小
+      async-pool-size: 10              # 异步处理线程池大小
+  upload:
+    path: uploads  # 文件上传路径
+    max-file-size: 10MB  # 单个文件最大大小
+    allowed-extensions: jpg,jpeg,png,gif,webp,bmp  # 允许的文件扩展名
+    
+# 通用配置
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+# JWT通用配置
+jwt:
+  secret: ${JWT_SECRET:change-me-to-a-random-string-of-at-least-64-characters-000000000000}
+  expiration: 604800  # 7天
+
+# 应用自定义配置
+app:
+  upload:
+    path: uploads  # 文件上传路径
+    max-file-size: 30MB  # 单个文件最大大小 (提升: 原10MB)
+    allowed-extensions: jpg,jpeg,png,gif,webp,bmp  # 允许的文件扩展名
+
+# 文件上传配置
+file:
+  upload:
+    max-size: 30MB
+    allowed-types: jpg,jpeg,png,gif,pdf,doc,docx
+    base-path: /uploads
+
+# 日志配置
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} -%5p %pid --- [%15.15t] %-40.40logger{39} : %m%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  level:
+    root: info
+    com.hubu.cloud: debug
+
+# Swagger配置
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+  show-actuator: true
+
+# 管理端点
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+  info:
+    build:
+      enabled: true
+    env:
+      enabled: true
+
+# 应用信息
+info:
+  app:
+    name: 湖大萧云平台
+    description: 湖北大学校园服务平台后端服务
+    version: 1.1.0
+    encoding: UTF-8
+    java:
+      version: 17
+
+  mvc:
+    throw-exception-if-no-handler-found: true
+  web:
+    resources:
+      add-mappings: false

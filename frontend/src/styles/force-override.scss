@@ -1,0 +1,289 @@
+// 强制样式覆盖 - 确保在所有环境下颜色一致
+// 这个文件专门用于解决生产环境和开发环境颜色不一致的问题
+
+// 最高优先级的Element Plus主题覆盖
+html,
+body,
+#app,
+* {
+  --el-color-primary: #007750 !important;
+  --el-color-primary-light-3: #40a373 !important;
+  --el-color-primary-light-5: #66b388 !important;
+  --el-color-primary-light-7: #8cc29e !important;
+  --el-color-primary-light-8: #a6d1b3 !important;
+  --el-color-primary-light-9: #bfe0c9 !important;
+  --el-color-primary-dark-2: #005c3b !important;
+}
+
+// 强制所有按钮使用绿色主题
+.el-button--primary,
+button.el-button--primary,
+.el-button.el-button--primary,
+[class*="el-button--primary"] {
+  background-color: #007750 !important;
+  border-color: #007750 !important;
+  color: #ffffff !important;
+}
+
+.el-button--primary:hover,
+button.el-button--primary:hover,
+.el-button.el-button--primary:hover,
+[class*="el-button--primary"]:hover,
+.el-button--primary:focus,
+button.el-button--primary:focus,
+.el-button.el-button--primary:focus,
+[class*="el-button--primary"]:focus {
+  background-color: #40a373 !important;
+  border-color: #40a373 !important;
+  color: #ffffff !important;
+}
+
+.el-button--primary:active,
+button.el-button--primary:active,
+.el-button.el-button--primary:active,
+[class*="el-button--primary"]:active {
+  background-color: #005c3b !important;
+  border-color: #005c3b !important;
+  color: #ffffff !important;
+}
+
+// 强制所有text按钮使用绿色
+.el-button--text,
+button.el-button--text,
+.el-button.el-button--text,
+[class*="el-button--text"] {
+  color: #007750 !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+
+.el-button--text:hover,
+button.el-button--text:hover,
+.el-button.el-button--text:hover,
+[class*="el-button--text"]:hover,
+.el-button--text:focus,
+button.el-button--text:focus,
+.el-button.el-button--text:focus,
+[class*="el-button--text"]:focus {
+  background-color: #bfe0c9 !important;
+  color: #007750 !important;
+  border-color: transparent !important;
+}
+
+// 强制成功按钮
+.copy-btn.success,
+button.copy-btn.success,
+.el-button.copy-btn.success,
+.el-button.success {
+  background-color: #67c23a !important;
+  border-color: #67c23a !important;
+  color: #ffffff !important;
+}
+
+.copy-btn.success:hover,
+button.copy-btn.success:hover,
+.el-button.copy-btn.success:hover,
+.el-button.success:hover {
+  background-color: #85ce61 !important;
+  border-color: #85ce61 !important;
+  color: #ffffff !important;
+}
+
+// 强制链接颜色
+a,
+.el-link,
+.el-button--text.is-link {
+  color: #007750 !important;
+}
+
+a:hover,
+.el-link:hover,
+.el-button--text.is-link:hover {
+  color: #40a373 !important;
+}
+
+// 强制菜单项颜色
+.el-menu-item.is-active,
+.el-submenu.is-active > .el-submenu__title {
+  color: #007750 !important;
+  border-bottom-color: #007750 !important;
+}
+
+// 强制输入框聚焦颜色
+.el-input.is-focus .el-input__wrapper,
+.el-input__wrapper.is-focus,
+.el-input:focus-within .el-input__wrapper,
+.el-textarea.is-focus .el-textarea__inner,
+.el-textarea__inner:focus {
+  border-color: #007750 !important;
+  box-shadow: 0 0 0 1px #007750 inset !important;
+}
+
+// 强制选择器颜色
+.el-select .el-input.is-focus .el-input__wrapper {
+  border-color: #007750 !important;
+}
+
+.el-select-dropdown__item.selected {
+  color: #007750 !important;
+}
+
+// 强制分页器颜色
+.el-pager li.active,
+.el-pagination__jump .el-input__inner:focus {
+  color: #007750 !important;
+  border-color: #007750 !important;
+}
+
+.el-pagination .el-pager li:hover {
+  color: #007750 !important;
+}
+
+// 强制开关颜色
+.el-switch.is-checked .el-switch__core {
+  border-color: #007750 !important;
+  background-color: #007750 !important;
+}
+
+// 强制复选框颜色
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner {
+  background-color: #007750 !important;
+  border-color: #007750 !important;
+}
+
+// 强制单选框颜色
+.el-radio__input.is-checked .el-radio__inner {
+  border-color: #007750 !important;
+  background: #007750 !important;
+}
+
+.el-radio__input.is-checked+.el-radio__label {
+  color: #007750 !important;
+}
+
+// 强制滑块颜色
+.el-slider__runway .el-slider__bar {
+  background-color: #007750 !important;
+}
+
+.el-slider__button {
+  border-color: #007750 !important;
+}
+
+// 强制进度条颜色
+.el-progress-bar__inner {
+  background-color: #007750 !important;
+}
+
+// 强制标签颜色
+.el-tag--primary {
+  background-color: #bfe0c9 !important;
+  border-color: #a6d1b3 !important;
+  color: #005c3b !important;
+}
+
+// 强制步骤条颜色
+.el-steps .el-step.is-process .el-step__head {
+  color: #007750 !important;
+  border-color: #007750 !important;
+}
+
+.el-steps .el-step.is-finish .el-step__head {
+  color: #007750 !important;
+  border-color: #007750 !important;
+}
+
+.el-steps .el-step.is-finish .el-step__title {
+  color: #007750 !important;
+}
+
+// 强制表格选中行颜色
+.el-table tbody tr.current-row > td.el-table__cell {
+  background-color: #bfe0c9 !important;
+}
+
+.el-table--enable-row-hover tbody tr:hover > td.el-table__cell {
+  background-color: #bfe0c9 !important;
+}
+
+// 强制时间线颜色
+.el-timeline-item__node--primary {
+  background-color: #007750 !important;
+}
+
+// 强制徽章颜色
+.el-badge__content.is-fixed {
+  background-color: #007750 !important;
+}
+
+// 强制抽屉和对话框中的按钮
+.el-drawer .el-button--primary,
+.el-dialog .el-button--primary {
+  background-color: #007750 !important;
+  border-color: #007750 !important;
+  color: #ffffff !important;
+}
+
+.el-drawer .el-button--primary:hover,
+.el-dialog .el-button--primary:hover {
+  background-color: #40a373 !important;
+  border-color: #40a373 !important;
+}
+
+// 强制消息提示颜色
+.el-message--success .el-message__icon {
+  color: #67c23a !important;
+}
+
+.el-notification--success .el-notification__icon {
+  color: #67c23a !important;
+}
+
+// 为了确保优先级，使用body前缀
+body .el-button--primary {
+  background-color: #007750 !important;
+  border-color: #007750 !important;
+  color: #ffffff !important;
+}
+
+body .el-button--primary:hover,
+body .el-button--primary:focus {
+  background-color: #40a373 !important;
+  border-color: #40a373 !important;
+  color: #ffffff !important;
+}
+
+body .el-button--text {
+  color: #007750 !important;
+}
+
+body .el-button--text:hover,
+body .el-button--text:focus {
+  background-color: #bfe0c9 !important;
+  color: #007750 !important;
+}
+
+// 特殊情况：对于Vue组件中动态生成的Element Plus组件
+[data-v-*] .el-button--primary {
+  background-color: #007750 !important;
+  border-color: #007750 !important;
+  color: #ffffff !important;
+}
+
+[data-v-*] .el-button--primary:hover,
+[data-v-*] .el-button--primary:focus {
+  background-color: #40a373 !important;
+  border-color: #40a373 !important;
+  color: #ffffff !important;
+}
+
+[data-v-*] .el-button--text {
+  color: #007750 !important;
+}
+
+[data-v-*] .el-button--text:hover,
+[data-v-*] .el-button--text:focus {
+  background-color: #bfe0c9 !important;
+  color: #007750 !important;
+}

@@ -1,0 +1,40 @@
+// 响应式设计全局样式
+
+// 移动端优先断点
+$mobile-max: 767px;
+$tablet-max: 1023px;
+
+// 通用容器
+.responsive-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+// 标题自适应
+.responsive-title {
+  font-size: 1.5rem;
+  @media (max-width: $mobile-max) {
+    font-size: 1.1rem;
+  }
+}
+
+// 卡片自适应
+.post-card {
+  padding: 16px;
+  margin-bottom: 12px;
+  @media (max-width: $mobile-max) {
+    padding: 10px;
+    margin-bottom: 8px;
+  }
+}
+
+// 按钮自适应
+.base-btn {
+  font-size: 15px;
+  @media (max-width: $mobile-max) {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}

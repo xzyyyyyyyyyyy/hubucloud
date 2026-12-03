@@ -1,0 +1,19 @@
+# Filebeat 配置示例：采集 Spring Boot JSON 日志到 ELK
+filebeat.inputs:
+  - type: filestream
+    id: hubucloud-elk-log
+    enabled: true
+    paths:
+      - /workspaces/hubucloud/backend/logs/elk.log*
+    fields:
+      service: hubucloud-backend
+    fields_under_root: true
+    json.keys_under_root: true
+    json.add_error_key: true
+
+output.elasticsearch:
+  hosts: ["http://localhost:9200"]
+  index: "hubucloud-log-%{+yyyy.MM.dd}"
+
+setup.kibana:
+  host: "localhost:5601"

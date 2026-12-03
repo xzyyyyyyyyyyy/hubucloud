@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "properties": {
+      "id":        { "type": "long" },
+      "name":      { "type": "text", "analyzer": "ik_max_word" },
+      "desc":      { "type": "text", "analyzer": "ik_max_word" },
+      "category":  { "type": "keyword" },
+      "address":   { "type": "text", "analyzer": "ik_max_word" },
+      "created_at":{ "type": "date" }
+    }
+  }
+}

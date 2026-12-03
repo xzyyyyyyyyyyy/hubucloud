@@ -1,0 +1,34 @@
+# <type>(<scope>): <subject>
+#
+# <body>
+#
+# <footer>
+
+# Type说明:
+# feat:     新功能
+# fix:      Bug修复
+# docs:     文档更新
+# style:    代码格式调整
+# refactor: 代码重构
+# test:     测试相关
+# chore:    构建/工具链相关
+# perf:     性能优化
+# ci:       CI/CD相关
+
+# Scope说明(可选):
+# auth:     认证模块
+# forum:    论坛模块
+# job:      兼职模块
+# order:    订单模块
+# ui:       界面相关
+# api:      接口相关
+
+# 示例:
+# feat(auth): 添加学生身份认证功能
+# fix(forum): 修复帖子删除权限问题
+# docs: 更新API文档
+
+# 分支命名规范:
+# 功能分支:   feature/<模块名>-<简要描述>  例如: feature/user-authentication
+# 修复分支:   hotfix/<简要描述>           例如: hotfix/login-bug-fix
+# 发布分支:   release/v<版本号>           例如: release/v1.0.0

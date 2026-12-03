@@ -1,0 +1,64 @@
+{
+  "name": "湖大萧云",
+  "short_name": "萧云",
+  "description": "湖北大学校园服务平台 - 兼职、餐饮、活动、认证一站式服务",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7fa",
+  "theme_color": "#007750",
+  "categories": ["education", "lifestyle", "utilities"],
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "校内兼职",
+      "short_name": "兼职",
+      "description": "查看校内兼职机会",
+      "url": "/parttime",
+      "icons": [
+        {
+          "src": "logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "萧云黑卡",
+      "short_name": "黑卡",
+      "description": "萧云黑卡专属权益",
+      "url": "/black-card",
+      "icons": [
+        {
+          "src": "logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "失物招领",
+      "short_name": "寻物",
+      "description": "校园失物招领平台",
+      "url": "/lost-found",
+      "icons": [
+        {
+          "src": "logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+// 主题颜色
+$primary-color: #007750;
+$primary-color-light: #26a77b;
+$primary-color-dark: #005c3b;
+$success-color: #52c41a;
+$warning-color: #faad14;
+$danger-color: #f5222d;
+$info-color: #13c2c2;
+
+// 响应式断点
+$mobile-max: 480px;
+$tablet-min: 481px;
+$tablet-max: 900px;
+$desktop-min: 901px;
+
+// CSS 变量定义 - 支持深色浅色模式
+:root {
+  // 浅色模式
+  --text-color-primary: #262626;
+  --text-color-secondary: #595959;
+  --text-color-disabled: #bfbfbf;
+  --text-color: #222;
+  --text-color-light: #666;
+  
+  --background-color-base: #f0f2f5;
+  --background-color-light: #fafafa;
+  --background-color: #f7f8fa;
+  --card-bg: #fff;
+  --surface-bg: #ffffff;
+  
+  --border-color-base: #d9d9d9;
+  --border-color-split: #f0f0f0;
+  --border-color: #e0e0e0;
+  --accent-color: #e6f4ef;
+  
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --overlay-bg: rgba(0, 0, 0, 0.45);
+  
+  // Element Plus 专用变量
+  --el-color-primary: #007750;
+  --el-color-primary-light-3: #40a373;
+  --el-color-primary-light-5: #66b388;
+  --el-color-primary-light-7: #8cc29e;
+  --el-color-primary-light-8: #a6d1b3;
+  --el-color-primary-light-9: #bfe0c9;
+  --el-color-primary-dark-2: #005c3b;
+}
+
+// 深色模式变量覆盖
+[data-theme='dark'] {
+  --text-color-primary: #ffffff;
+  --text-color-secondary: #c9c9c9;
+  --text-color-disabled: #595959;
+  --text-color: #ffffff;
+  --text-color-light: #a6a6a6;
+  
+  --background-color-base: #141414;
+  --background-color-light: #1f1f1f;
+  --background-color: #161618;
+  --card-bg: #1f1f1f;
+  --surface-bg: #262626;
+  
+  --border-color-base: #434343;
+  --border-color-split: #303030;
+  --border-color: #434343;
+  --accent-color: #1a3529;
+  
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --overlay-bg: rgba(0, 0, 0, 0.65);
+  
+  // Element Plus 深色模式变量
+  --el-color-primary: #007750;
+  --el-color-primary-light-3: #40a373;
+  --el-color-primary-light-5: #66b388;
+  --el-color-primary-light-7: #8cc29e;
+  --el-color-primary-light-8: #a6d1b3;
+  --el-color-primary-light-9: #bfe0c9;
+  --el-color-primary-dark-2: #005c3b;
+  
+  // 其他Element Plus组件深色适配
+  --el-bg-color: #1f1f1f;
+  --el-bg-color-page: #161618;
+  --el-bg-color-overlay: #1f1f1f;
+  --el-text-color-primary: #ffffff;
+  --el-text-color-regular: #c9c9c9;
+  --el-text-color-secondary: #a6a6a6;
+  --el-text-color-placeholder: #595959;
+  --el-text-color-disabled: #595959;
+  --el-border-color: #434343;
+  --el-border-color-light: #303030;
+  --el-border-color-lighter: #262626;
+  --el-border-color-extra-light: #1f1f1f;
+  --el-border-color-dark: #595959;
+  --el-border-color-darker: #6c6c6c;
+  --el-fill-color: #262626;
+  --el-fill-color-light: #1f1f1f;
+  --el-fill-color-lighter: #191919;
+  --el-fill-color-extra-light: #161616;
+  --el-fill-color-dark: #303030;
+  --el-fill-color-darker: #434343;
+  --el-fill-color-blank: transparent;
+}
+
+// SCSS 变量 - 引用 CSS 变量
+$text-color-primary: var(--text-color-primary);
+$text-color-secondary: var(--text-color-secondary);
+$text-color-disabled: var(--text-color-disabled);
+$text-color: var(--text-color);
+$text-color-light: var(--text-color-light);
+
+$background-color-base: var(--background-color-base);
+$background-color-light: var(--background-color-light);
+$background-color: var(--background-color);
+$card-bg: var(--card-bg);
+
+$border-color-base: var(--border-color-base);
+$border-color-split: var(--border-color-split);
+$border-color: var(--border-color);
+$accent-color: var(--accent-color);
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 圆角
+$border-radius-small: 4px;
+$border-radius-base: 6px;
+$border-radius-large: 8px;
+
+// 阴影
+$box-shadow-base: 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 6px rgba(0, 0, 0, 0.04);
+$box-shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+
+// 响应式混合
+@mixin mobile {
+  @media (max-width: #{$mobile-max}) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (min-width: #{$tablet-min}) and (max-width: #{$tablet-max}) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: #{$desktop-min}) {
+    @content;
+  }
+}
+
+@mixin tablet-up {
+  @media (min-width: #{$tablet-min}) {
+    @content;
+  }
+}
+
+// 容器最大宽度混合
+@mixin container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-md;
+  
+  @include tablet {
+    padding: 0 $spacing-lg;
+  }
+  
+  @include desktop {
+    padding: 0 $spacing-xl;
+  }
+}
+
+// 移动端容器
+@mixin mobile-container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 $spacing-md;
+}
+
+// 卡片样式混合
+@mixin card {
+  background: var(--card-bg);
+  border-radius: $border-radius-large;
+  box-shadow: $box-shadow-light;
+  transition: all 0.3s ease;
+  
+  [data-theme='dark'] & {
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.3);
+  }
+}

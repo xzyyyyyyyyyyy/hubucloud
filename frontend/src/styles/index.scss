@@ -1,0 +1,151 @@
+@use './variables.scss' as *;
+@use './mixins.scss' as *;
+@use './element.scss' as *;
+@use './theme.scss' as *;
+@use './edge-compat.scss' as *;
+
+// 全局Element Plus主题强制覆盖 - 最高优先级
+* {
+  --el-color-primary: #007750 !important;
+  --el-color-primary-light-3: #40a373 !important;
+  --el-color-primary-light-5: #66b388 !important;
+  --el-color-primary-light-7: #8cc29e !important;
+  --el-color-primary-light-8: #a6d1b3 !important;
+  --el-color-primary-light-9: #bfe0c9 !important;
+  --el-color-primary-dark-2: #005c3b !important;
+}
+
+// 全局样式重置
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#app {
+  height: 100%;
+  background: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+// 链接样式
+a {
+  color: $primary-color;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  &:hover {
+    color: $primary-color-dark;
+  }
+}
+
+// 按钮通用样式 - 强制绿色主题
+button, .el-button {
+  transition: all 0.2s ease;
+}
+
+// 强制覆盖所有Element Plus按钮颜色
+.el-button--primary,
+.el-button.el-button--primary {
+  background-color: #007750 !important;
+  border-color: #007750 !important;
+  color: #ffffff !important;
+}
+
+.el-button--primary:hover,
+.el-button.el-button--primary:hover,
+.el-button--primary:focus,
+.el-button.el-button--primary:focus {
+  background-color: #40a373 !important;
+  border-color: #40a373 !important;
+  color: #ffffff !important;
+}
+
+.el-button--primary:active,
+.el-button.el-button--primary:active {
+  background-color: #005c3b !important;
+  border-color: #005c3b !important;
+  color: #ffffff !important;
+}
+
+.el-button--text,
+.el-button.el-button--text {
+  color: #007750 !important;
+}
+
+.el-button--text:hover,
+.el-button.el-button--text:hover,
+.el-button--text:focus,
+.el-button.el-button--text:focus {
+  background-color: #bfe0c9 !important;
+  color: #007750 !important;
+}
+
+// 成功状态按钮（复制成功时使用）
+.copy-btn.success,
+.el-button.copy-btn.success {
+  background-color: #67c23a !important;
+  border-color: #67c23a !important;
+  color: #ffffff !important;
+}
+
+.copy-btn.success:hover,
+.el-button.copy-btn.success:hover {
+  background-color: #85ce61 !important;
+  border-color: #85ce61 !important;
+  color: #ffffff !important;
+}
+
+// 输入框通用样式
+input, .el-input__inner {
+  background: var(--surface-bg) !important;
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+  transition: all 0.2s ease;
+  
+  &:focus {
+    border-color: $primary-color !important;
+  }
+}
+
+// 通用工具类
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.flex { display: flex; }
+.flex-center { 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+}
+.flex-between { 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+}
+
+// 间距工具类
+@each $key, $value in (xs: 4px, sm: 8px, md: 16px, lg: 24px, xl: 32px) {
+  .m-#{$key} { margin: $value; }
+  .mt-#{$key} { margin-top: $value; }
+  .mr-#{$key} { margin-right: $value; }
+  .mb-#{$key} { margin-bottom: $value; }
+  .ml-#{$key} { margin-left: $value; }
+  
+  .p-#{$key} { padding: $value; }
+  .pt-#{$key} { padding-top: $value; }
+  .pr-#{$key} { padding-right: $value; }
+  .pb-#{$key} { padding-bottom: $value; }
+  .pl-#{$key} { padding-left: $value; }
+}

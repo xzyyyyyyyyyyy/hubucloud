@@ -1,0 +1,145 @@
+// Element Plus 样式覆盖
+
+// 强制覆盖 Element Plus 主题色 - 使用最高优先级
+:root {
+  --el-color-primary: #007750 !important;
+  --el-color-primary-light-3: #40a373 !important;
+  --el-color-primary-light-5: #66b388 !important;
+  --el-color-primary-light-7: #8cc29e !important;
+  --el-color-primary-light-8: #a6d1b3 !important;
+  --el-color-primary-light-9: #bfe0c9 !important;
+  --el-color-primary-dark-2: #005c3b !important;
+  
+  // 确保成功色为绿色而不是蓝色
+  --el-color-success: #52c41a !important;
+  --el-color-success-light-3: #73d13d !important;
+  --el-color-success-light-5: #95de64 !important;
+  --el-color-success-light-7: #b7eb8f !important;
+  --el-color-success-light-8: #d9f7be !important;
+  --el-color-success-light-9: #f6ffed !important;
+  --el-color-success-dark-2: #389e0d !important;
+}
+
+// 强制覆盖HTML和body级别
+html {
+  --el-color-primary: #007750 !important;
+  --el-color-primary-light-3: #40a373 !important;
+  --el-color-primary-light-5: #66b388 !important;
+  --el-color-primary-light-7: #8cc29e !important;
+  --el-color-primary-light-8: #a6d1b3 !important;
+  --el-color-primary-light-9: #bfe0c9 !important;
+  --el-color-primary-dark-2: #005c3b !important;
+}
+
+body {
+  --el-color-primary: #007750 !important;
+  --el-color-primary-light-3: #40a373 !important;
+  --el-color-primary-light-5: #66b388 !important;
+  --el-color-primary-light-7: #8cc29e !important;
+  --el-color-primary-light-8: #a6d1b3 !important;
+  --el-color-primary-light-9: #bfe0c9 !important;
+  --el-color-primary-dark-2: #005c3b !important;
+}
+
+// 按钮样式调整 - 强制绿色主题
+.el-button {
+  border-radius: 6px;
+  
+  &.el-button--primary {
+    background-color: #007750 !important;
+    border-color: #007750 !important;
+    color: #ffffff !important;
+    
+    &:hover {
+      background-color: #40a373 !important;
+      border-color: #40a373 !important;
+    }
+    
+    &:focus {
+      background-color: #40a373 !important;
+      border-color: #40a373 !important;
+    }
+    
+    &:active {
+      background-color: #005c3b !important;
+      border-color: #005c3b !important;
+    }
+  }
+  
+  &.el-button--text {
+    color: #007750 !important;
+    
+    &:hover {
+      background-color: #bfe0c9 !important;
+      color: #007750 !important;
+    }
+    
+    &:focus {
+      background-color: #bfe0c9 !important;
+      color: #007750 !important;
+    }
+  }
+  
+  &.el-button--success {
+    background-color: #67c23a !important;
+    border-color: #67c23a !important;
+    
+    &:hover {
+      background-color: #85ce61 !important;
+      border-color: #85ce61 !important;
+    }
+  }
+}
+
+// 卡片样式调整
+.el-card {
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+  
+  .el-card__header {
+    border-bottom: 1px solid #f0f0f0;
+  }
+}
+
+// 输入框样式调整
+.el-input {
+  .el-input__wrapper {
+    border-radius: 6px;
+    
+    &.is-focus {
+      box-shadow: 0 0 0 1px #007750 inset !important;
+    }
+  }
+}
+
+// 消息提示样式调整
+.el-message {
+  border-radius: 6px;
+}
+
+// 导航菜单样式调整
+.el-menu {
+  border-right: none;
+  
+  .el-menu-item {
+    &:hover {
+      background-color: rgba(0, 119, 80, 0.1) !important;
+    }
+    
+    &.is-active {
+      background-color: rgba(0, 119, 80, 0.1) !important;
+      color: #007750 !important;
+    }
+  }
+}
+
+// Badge 样式调整
+.el-badge {
+  &.el-badge--success .el-badge__content {
+    background-color: #52c41a !important;
+  }
+  
+  &.el-badge--primary .el-badge__content {
+    background-color: #007750 !important;
+  }
+}

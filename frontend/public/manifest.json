@@ -1,0 +1,65 @@
+{
+  "name": "湖大萧云",
+  "short_name": "湖大萧云",
+  "description": "湖北大学校园生活服务平台",
+  "theme_color": "#007750",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "lifestyle", "utilities"],
+  "lang": "zh-CN",
+  "shortcuts": [
+    {
+      "name": "湖大论坛",
+      "short_name": "论坛",
+      "description": "访问湖大论坛",
+      "url": "/forum",
+      "icons": [
+        {
+          "src": "/logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "失物招领",
+      "short_name": "招领",
+      "description": "查看失物招领信息",
+      "url": "/lost-found",
+      "icons": [
+        {
+          "src": "/logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "校内兼职",
+      "short_name": "兼职",
+      "description": "查找校内兼职机会",
+      "url": "/parttime",
+      "icons": [
+        {
+          "src": "/logo.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
